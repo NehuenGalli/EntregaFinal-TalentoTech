@@ -1,0 +1,94 @@
+/* Contenedor principal del login */
+.form-login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Formulario de login */
+.form-login {
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  background-color: rgb(53, 52, 52);
+}
+
+/* Título del formulario */
+.form-login h2 {
+  text-align: center;
+  margin: 0 0 2rem 0;
+  font-weight: 600;
+  font-size: 1.8rem;
+  position: relative;
+}
+
+
+/* Grupos de input */
+.form-login > div {
+  margin-bottom: 1.5rem;
+}
+
+/* Labels */
+.form-login label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Inputs */
+.form-login input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 2px solid #e0e6ed;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+  color: black;
+}
+
+.form-login input:focus {
+  outline: none;
+  border-color: #3498db;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+
+
+/* Botón de submit */
+.form-login button[type="submit"] {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.form-login button[type="submit"]:hover {
+  background: linear-gradient(135deg, #2980b9, #2573a7);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+.form-login button[type="submit"]:active {
+  transform: translateY(0);
+}
+
+
+
